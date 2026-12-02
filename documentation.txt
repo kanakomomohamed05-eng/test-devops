@@ -1,1 +1,2 @@
-ajout nouvelle fonctionnalité
+ajout nouvelle fonctionnalité 
+ajout deuxieme fonctionnalite
